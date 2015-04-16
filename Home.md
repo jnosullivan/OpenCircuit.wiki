@@ -5,5 +5,3 @@ We are an Open Source Project working to create a completely Open Source circuit
 
 
 Commiters: John O'Sullivan and August Meyer
-
-If you would like to contribute/commit, contact us at ContactOpenCircuit@gmail.com
