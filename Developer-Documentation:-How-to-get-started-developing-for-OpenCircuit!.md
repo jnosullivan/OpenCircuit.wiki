@@ -10,11 +10,11 @@ Warning: The code was written in iOS SDK 8.3 Xcode 6.0 or higher
 
 1) "Clone to Desktop" or Download Code
 
-2) Open OpenCircuit.xcodeproj
+2) Open OpenCircuit.xcodeproj project file
 
 3) At the top right of the Xcode window select the device you like to run on. 
 
-4) Press the run arrow to build and run OpenCircuit
+4) Press the run arrow to build and run OpenCircuit app
 
 # Contributing 
 
