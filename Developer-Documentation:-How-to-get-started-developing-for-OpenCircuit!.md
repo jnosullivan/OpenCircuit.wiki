@@ -4,7 +4,9 @@
 
 https://developer.apple.com/xcode/ 
 
-Warning: The code was written in iOS SDK 8.3 Xcode 6.0 or higher
+Warning: The code was written in iOS SDK 8.3 Xcode 6.0 or higher  
+
+Our code is completed in Objective-C. Future versions may be in Swift, but for now we are working with Objective-C.
 
 # Get and Run code!
 
