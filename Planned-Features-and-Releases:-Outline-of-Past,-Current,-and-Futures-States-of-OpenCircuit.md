@@ -1,0 +1,29 @@
+This page serves as a reference for features of OpenCircuit past, current, and future. We also detail releases and versions of OpenCircuit that have been released, are currently released, and will be released as OpenCircuit grows.
+
+####Milestone Timeline  
+
+Created: 3.26.15 by August Meyer and John O'Sullivan on behalf of LuTec  
+
+**Milestone 1**: Create repository (DONE)
+
+**Milestone 2**: Create "mission statement" in README, and push initial commit.  (DONE)
+
+**Milestone 3**: Implement screenshot capability (DONE)
+
+**Milestone 4**: Create selectable menu for users to select components and drag them to their circuit diagram. (DONE)   
+
+**Milestone 5**: Document a list of all electrical components that are to be featured initially in the app.  (DONE)
+
+**Milestone 6**: Draw images for each component based on electrical standards and add them to the repo.  
+
+**Milestone 7**: Implement movable view to act as basis for all circuits/components.
+
+**Milestone 8**: Add all components to the movable view.  
+
+**Milestone 9**: Implement "wiring" capability, so that each component may be wired together into a circuit by the user.  
+
+**Milestone 10**: Using screenshot capability, expand into other savable formats for the circuit diagrams including PNG and PDF.  
+
+**Milestone 11**: Create app icon and submit to the App Store. 
+
+**Milestone 12**: Expand app with community support and input from there!  
