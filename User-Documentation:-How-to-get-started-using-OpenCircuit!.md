@@ -9,3 +9,8 @@ Hi there! Welcome to OpenCircuit. We're glad you decided to use our app! Here we
 * Quick Start Guide: This is easy - when our app is on the App Store, just download it, click on the app's icon on your iOS app, and you're good! To start drawing a circuit, choose a component from the "+" menu, add any notes to the component, and drag it to where you'd like to rest on your diagram. You can then drag wires between components to make sure that you don't have an open circuit (get it! ha!). You can then save an image of your diagram by pressing the share button (notated by the standard iOS share button)! 
 
 * Marketting: Attached to this post are screenshots of our app. Take a look at them to see what is in store for you when using OpenCircuit!
+
+![](http://i.imgur.com/6fpLPDS)  
+![](http://i.imgur.com/fHG0RpL.png)  
+![](http://i.imgur.com/hfcPMjH.png)  
+![](http://i.imgur.com/WgfA7k3.png)
