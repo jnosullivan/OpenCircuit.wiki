@@ -6,6 +6,10 @@ https://developer.apple.com/xcode/
 
 Warning: The code was written in iOS SDK 8.3 Xcode 6.0 or higher
 
+# Get and Run code!
+
+
+
 # How to add an component!
 
 1) Create the image in the .png format to represent your component. Then copy it to your project directory, if this is not done it would load correctly onto your device.  
