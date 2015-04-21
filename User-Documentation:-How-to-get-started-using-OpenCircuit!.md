@@ -1,4 +1,4 @@
-Hi there! Welcome to OpenCircuit. We're glad you decided to use our app! Here we will detail how you can use our app to the fullest! This guide is broken up into the individual features our app offers, as well as a quick how-to on submitting issues or suggestions you have for/with OpenCircuit!
+Hi there! Welcome to OpenCircuit. We're glad you decided to use our app! Here we will detail how you can use our app to the fullest!
 
 * Requirements: To use OpenCircuit, you must be using an iPhone or iPad running iOS 7 or later. Our app is very lightweight and should work on any devices able to run these operating systems - if you have issues running OpenCircuit, let us know in the Issue Tracker!  
 
