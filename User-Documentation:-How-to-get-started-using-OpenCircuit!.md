@@ -10,7 +10,7 @@ Hi there! Welcome to OpenCircuit. We're glad you decided to use our app! Here we
 
 * Marketting: Attached to this post are screenshots of our app. Take a look at them to see what is in store for you when using OpenCircuit!
 
-![](http://imgur.com/6fpLPDS)  
+![](http://i.imgur.com/5qsvcvI.png)
 ![](http://i.imgur.com/fHG0RpL.png)  
 ![](http://i.imgur.com/hfcPMjH.png)  
 ![](http://i.imgur.com/WgfA7k3.png)
