@@ -14,7 +14,7 @@ Created: 3.26.15 by August Meyer and John O'Sullivan on behalf of LuTec
 
 **Milestone 5**: Document a list of all electrical components that are to be featured initially in the app.  (DONE)  
 
-The above five milestones made up **v0.1**.
+The above five milestones made up **v0.1**. Version 0.1 was released on March 26, 2015.  
 
 **Milestone 6**: Draw images for each component based on electrical standards and add them to the repo.  (DONE) 
 
@@ -24,7 +24,7 @@ The above five milestones made up **v0.1**.
 
 **Milestone 9**: Implement "wiring" capability, so that each component may be wired together into a circuit by the user.  (DONE)
 
-Milestones 6-9, in addition to the completion of milestones 1-5, make up **v0.2**.
+Milestones 6-9, in addition to the completion of milestones 1-5, make up **v0.2**. Version 0.2 was released on April 16, 2015.  
 
 **Milestone 10**: Using screenshot capability, expand into other savable formats for the circuit diagrams including PNG and PDF.  
 
@@ -34,7 +34,7 @@ Milestones 6-9, in addition to the completion of milestones 1-5, make up **v0.2*
 
 As soon as we have completed up to Milestone 11, our app will have its **v1.0**! That's when we get to start having even more fun adding features requested by users from all over the world who download our app on the App Store!  
 
-As you all can see from the above milestones, we have completed most of our initial vision for OpenCircuit. We are currently in the process of submitting OpenCircuit to the iOS App Store. As soon as it is approved, we will post a download link here so everyone can easily see it. However, even though we are about to officially have OpenCircuit's first wide release, we do not plan on stopping there! We hope to implement other features as this app grows. Below are features we hope to implement soon - through work on our own (John O'Sullivan and August Meyer) and through contributions from the community.  
+As you all can see from the above milestones, we have completed most of our initial vision for OpenCircuit. As soon as Open Circuit is submitted to the App Store for our **v1.0** release, we will post a download link here so everyone can easily see it.To get to this point, we need to create an app icon, along with some more graphic design work as per Apple's App Store policies. We do not plan on stopping there! We hope to implement other features as this app grows. Below are features we hope to implement soon - through work on our own (John O'Sullivan and August Meyer) and through contributions from the community.  
 
 * A better wiring solution. As of now, we simply have individual wire-segments that must be linked together manually, and admittedly un-prettilly. Soon we hope to create a better wiring solution similar to other current circuit-drawing applications like the wonderful Fritzing (another great open source project).  
 
