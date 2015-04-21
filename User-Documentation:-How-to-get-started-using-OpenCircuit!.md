@@ -2,7 +2,7 @@ Hi there! Welcome to OpenCircuit. We're glad you decided to use our app! Here we
 
 * Requirements: To use OpenCircuit, you must be using an iPhone or iPad running iOS 7 or later. Our app is very lightweight and should work on any devices able to run these operating systems - if you have issues running OpenCircuit, let us know in the Issue Tracker!  
 
-* How to Download: Our app will be available on the iOS app store soon! For now, you can download our app from our GitHub page here - we will have a formal, wide release soon!  
+* How to Download: Our app will be available on the iOS app store soon! For now, you can download our app from our GitHub page here - we will have a formal, wide release in May 2015.
 
 * Mailing List: If you want to see what our developer community is like, or want to learn more about this awesome OpenCircuit project, you can check out our mailing list Google Group at https://groups.google.com/d/forum/open-circuit-mailing-list or email the group directly at open-circuit-mailing-list@googlegroups.com
 
