@@ -44,4 +44,4 @@ if ([str isEqualToString:@"componentname"]) {
     }
 </pre>  
 
-If you would like to contribute in other ways, such as adding new functionality that we have described in our Planned Features wiki page or other functionality or features you think up on your own, please contact us either using the contact email below, or by posting in our Google Group mailing list. We love to hear from developers of all skill levels, and welcome any help we can get!
+If you would like to contribute in other ways, such as adding new functionality that we have described in our Planned Features wiki page or other functionality or features you think up on your own, please contact us either using the contact email below, or by posting in our Google Group mailing list. We love to hear from developers of all skill levels, and welcome any help we can get! Also, feel free to make use of our issue tracker on GitHub to let us know of any requested changes you'd like to be made to OpenCircuit.
