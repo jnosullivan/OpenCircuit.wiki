@@ -1,16 +1,23 @@
+# Tools
+
+##### Xcode (Required)
+
+https://developer.apple.com/xcode/ 
+
+Warning: The code was written in iOS SDK 8.3 Xcode 6.0 or higher
 
 # How to add an component!
 
-##### 1) Create the image in the .png format to represent your component.
+1) Create the image in the .png format to represent your component. Then copy it to your project directory, if this is not done it would load correctly onto your device.  
 
-##### 2) Add the component name to the components name array in the OCActionSheetPickerView uipickerview in the addButtonPressed selector. 
+2) Add the component name to the components name array in the OCActionSheetPickerView uipickerview in the addButtonPressed selector. 
 
-##### 3) Finally add the following code to the  -(void)actionSheetPickerView:(OCActionSheetPickerView *)pickerView didSelectTitles:(NSArray *)titles method
+3) Finally add the following code to the  -(void)actionSheetPickerView:(OCActionSheetPickerView *)pickerView didSelectTitles:(NSArray *)titles method
 <pre>
-if ([str isEqualToString:@"Wire"]) {
+if ([str isEqualToString:@"componentname"]) {
         MovableView *movableViewImage = [[MovableView alloc] initWithFrame:CGRectMake(0, 0, 60, 20)];
         UIImageView *component = [[UIImageView alloc] initWithFrame:CGRectMake(0, 0, 60, 20)];
-        component.image = [UIImage imageNamed:@"Wire.png"];
+        component.image = [UIImage imageNamed:@"componentname.png"];
         UILabel *label = [[UILabel alloc] initWithFrame:CGRectMake(0, 0, 60, 10)];
         label.text = title;
         [label setFont:[UIFont systemFontOfSize:8]];
