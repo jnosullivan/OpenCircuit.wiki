@@ -40,4 +40,6 @@ if ([str isEqualToString:@"componentname"]) {
         movableViewImage.backgroundColor = [UIColor clearColor];
         [xview addSubview:movableViewImage];
     }
-</pre>
+</pre>  
+
+If you would like to contribute in other ways, such as adding new functionality that we have described in our Planned Features wiki page or other functionality or features you think up on your own, please contact us either using the contact email below, or by posting in our Google Group mailing list. We love to hear from developers of all skill levels, and welcome any help we can get!
