@@ -1,15 +1,3 @@
-
-User Documentation (20 points):
- This entry page should be primarily aimed at users. From this entry page, there should be a separate section for ALL needs of the user.
- The user documentation should include the following:
- Requirements List: So the user knows what are the hardware, software needs, etc.
- Download Area: Well annotated with version numers. Hopefully by the time the end
-￼￼Mailing List (5 points):
-of the semester rolls around, you have at least two versions (minor is OK).
- Marketing Area: A series of screen shots showing the software as it functions/works.
- Quick Start Guide: Instructions on how to use the software – many projects will
-require a good effort here sometimes.
-
 Hi there! Welcome to OpenCircuit. We're glad you decided to use our app! Here we will detail how you can use our app to the fullest! This guide is broken up into the individual features our app offers, as well as a quick how-to on submitting issues or suggestions you have for/with OpenCircuit!
 
 * Requirements: To use OpenCircuit, you must be using an iPhone or iPad running iOS 7 or later. Our app is very lightweight and should work on any devices able to run these operating systems - if you have issues running OpenCircuit, let us know in the Issue Tracker!  
