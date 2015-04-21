@@ -8,9 +8,17 @@ Warning: The code was written in iOS SDK 8.3 Xcode 6.0 or higher
 
 # Get and Run code!
 
+1) "Clone to Desktop" or Download Code
 
+2) Open OpenCircuit.xcodeproj
 
-# How to add an component!
+3) At the top right of the Xcode window select the device you like to run on. 
+
+4) Press the run arrow to build and run OpenCircuit
+
+# Contributing 
+
+## How to add an component!
 
 1) Create the image in the .png format to represent your component. Then copy it to your project directory, if this is not done it would load correctly onto your device.  
 
