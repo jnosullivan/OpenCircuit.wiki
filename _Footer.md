@@ -1,1 +1,1 @@
-Contact us at contactopencircuit@gmail.com if you would like to contribute to our open source project!
+Contact us at contactopencircuit@gmail.com if you would like to contribute to our open source project, or subscribe to our mailing list at https://groups.google.com/d/forum/open-circuit-mailing-list.
